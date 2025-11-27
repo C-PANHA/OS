@@ -1,0 +1,6 @@
+total 20
+-rwxr-xr-x 1 chhum-panha chhum-panha 16136 Nov 27 16:21 forkchild
+-rw-r--r-- 1 chhum-panha chhum-panha   706 Nov 27 16:21 forkchild.c
+-rw-r--r-- 1 chhum-panha chhum-panha     0 Nov 27 16:21 result_forkchild.txt
+This is the parent process. Waiting for child...
+Child process finished!
